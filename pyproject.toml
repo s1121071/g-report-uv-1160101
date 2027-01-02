@@ -8,8 +8,11 @@ authors = [
 ]
 requires-python = ">=3.14"
 dependencies = [
+    "folium>=1.1.0",
     "geopandas>=1.2.1",
     "jupyter>=1.1.1",
+    "mapclassify>=2.11.0",
+    "matplotlib>=3.11.2",
     "openpyxl>=3.1.5",
     "pandas>=3.1.2",
     "xlrd>=2.0.2",
